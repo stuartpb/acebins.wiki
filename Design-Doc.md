@@ -9,6 +9,8 @@ when on:
 - script is run on change
 - syntax checking is more frequent(?)
 - output is presented
+- bottoms of boxes can have wires pulled into input ports, which are declared (with given names
+- strategy for fighting loops?
 
 output is normally linked via a "thick cable" coming out of the script - cable has options to "collapse parent" which stacks the parent onto the retval box (first line is shown, as the affordance for expansion - acts like title), and (if output is a string) "sever", which makes the retval an editable, separate object, and disables script mode on the parent. (re-enabling script mode will generate a new linked output alongside / where the output was before being unlinked.)
 
@@ -20,6 +22,8 @@ possible return types:
 - DOM element: element in iframe (or, if element is iframe, just element-iframe?)
 - function: linked black box with input and output.
   - I'm thinking input and output might be left and right: one primary advantage being that this distinguishes the function's inputs from the factory input
+    - no wait, inputs come in on the left anyway. output can come from the bottom.
+  - if calling the function creates a function, that function needs to be clicked to get a UI instantiated, so as to prevent infinite recursion issues.
 - other types: toString.
 - errors will be reported in output boxes.
 
