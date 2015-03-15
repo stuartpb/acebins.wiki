@@ -19,8 +19,9 @@ possible return types:
 - string: read-only text from that string in a box.
 - DOM element: element in iframe (or, if element is iframe, just element-iframe?)
 - function: linked black box with input and output.
-  - I'm thinking input and output might be left and right: one primary advantage being that 
+  - I'm thinking input and output might be left and right: one primary advantage being that this distinguishes the function's inputs from the factory input
 - other types: toString.
+- errors will be reported in output boxes.
 
 ability to copy boxes from other acebins for a common library/libraries.
 also option to copy other acebins whole for forking, templates, etc.
