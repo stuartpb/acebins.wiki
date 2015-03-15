@@ -24,6 +24,7 @@ possible return types:
 - function: linked black box with input and output.
   - I'm thinking input and output might be left and right: one primary advantage being that this distinguishes the function's inputs from the factory input
     - no wait, inputs come in on the left anyway. output can come from the bottom.
+      - no it can't because the bottom is where the function itself is pulled. so function output goes out the right.
   - if calling the function creates a function, that function needs to be clicked to get a UI instantiated, so as to prevent infinite recursion issues.
 - other types: toString.
 - errors will be reported in output boxes.
