@@ -9,7 +9,8 @@ when on:
 - script is run on change
 - syntax checking is more frequent(?)
 - output is presented
-- bottoms of boxes can have wires pulled into input ports, which are declared (with given names
+- bottoms of boxes can have wires pulled into input ports, which are declared before the code in the box runs (with given names defaulting to $0 etc)
+  - if a wire is attached to a box with script mode that gets turned off / a function that ceases to be a function (error or other retval), its wire disappears and remains on the bottom in a "ghost" mode that will be automatically reattached/appeared if its target re-appears (or can be removed)
 - strategy for fighting loops?
 
 output is normally linked via a "thick cable" coming out of the script - cable has options to "collapse parent" which stacks the parent onto the retval box (first line is shown, as the affordance for expansion - acts like title), and (if output is a string) "sever", which makes the retval an editable, separate object, and disables script mode on the parent. (re-enabling script mode will generate a new linked output alongside / where the output was before being unlinked.)
